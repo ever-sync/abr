@@ -1,0 +1,18 @@
+.DS_Store
+**/.DS_Store
+
+# Materiais internos e arquivos-fonte locais
+*.pdf
+CALENDÁRIO/
+DESIGNER/
+IMAGENS/
+MATERIAL DA MARCA/
+VIDEO INSTITUCIONAL/
+tmp/
+
+# Arquivos de editor e sistema
+.idea/
+.vscode/
+*.swp
+*.log
+
